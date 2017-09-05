@@ -4,4 +4,6 @@ Reilex is a very barebones implementation of a councilor execution pipeline. Ess
 * Loader
 * Machine code -> REIL lifter
 * Symbolic Execution Engine
-* Some example applications
+* Some example applications  
+
+![reilex_diagram](https://github.com/enjhnsn2/reilex/blob/master/wiki/reilex_diagram.png)
