@@ -1,3 +1,5 @@
+![lifter_diagram](https://github.com/enjhnsn2/reilex/blob/master/wiki/lifter_diagram.png)  
+
 The second step in the pipeline is to lift the assembly to the (extended) Reverse Engineering Intermediate Language (REIL)**. REIL was created by Zynamics for use in their binary analysis IDE, BinNavi. The specification for REIL can be found [here](https://www.zynamics.com/binnavi/manual/html/reil_language.htm). I used an open source x86 to REIL binary lifter, the REIL Translation Library found [here](https://github.com/c01db33f/reil). This is a barebones implementation of a lifter, and a more complete one can be found [here](https://github.com/Cr4sh/openreil). I chose to use the REIL Translation Library because frankly, openreil was too complete and I wanted to build the fun parts myself. 
 
 Example:
