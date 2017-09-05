@@ -1,3 +1,4 @@
+![loader_diagram](https://github.com/enjhnsn2/reilex/blob/master/wiki/loader_diagram.png)
 The loader parses the metadata from the executable file in order extract relevant sections of the file
 as well as provide a convenient interface for the end user to access the data if necessary.
 Currently the loader supports:
