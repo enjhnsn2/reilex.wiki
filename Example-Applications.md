@@ -1,5 +1,5 @@
 ![analysis_diagram](https://github.com/enjhnsn2/reilex/blob/master/wiki/analysis_diagram.png)  
-There are two simple example applications that are currently working and on the repo. One is an exhaustive search for all possible end states in order to display the end state and the conditions for reaching it, the other is an exhaustive search over all execution paths in order to find unused code.  
+There are two simple example applications that are currently working and on the repo. One is an exhaustive search for all possible end states in order to display the end state and the conditions for reaching it, the other is an exhaustive search over all execution paths in order to find unused code. These are both available through a simple CLI as well as the API.  
 
 Checking all possible end states of program execution: 
 This can be done by picking a simple pathing strategy of taking all possible satisfiable paths and appending every end state and then printing off the end states.
