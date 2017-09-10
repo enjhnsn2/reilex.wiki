@@ -7,7 +7,7 @@ gen_cfg(): Generate a control flow graph from a set of REIL instructions
 ELF: Class for easily accessible metadata and sections/segments of elf files  
 
 Execution Engine:  
-Step(): Symbolically execute a single step
+Step(): Symbolically execute a single step  
 Execute(): Symbolically execute until end of current basic block  
 State: Class for symbolic values of registers and memory.   
 
