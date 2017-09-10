@@ -1,3 +1,4 @@
+This is the top level API, it provides the highest level of abstraction and is most likely the starting point for new applications.  
 Loader:  
 bin_to_CFG(): Generate a control flow graph from an executable file. Handles all the intermediary steps of setting up a project, i.e. invoking the loader, translation library, and generating the CFG.    
 gen_cfg(): Generate a control flow graph from a set of REIL instructions  
