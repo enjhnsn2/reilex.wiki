@@ -2,6 +2,7 @@
 
 The loader parses the metadata from the executable file in order extract relevant sections of the file
 as well as provide a convenient interface for the end user to access the data if necessary.
+  
 Currently the loader supports:
 * 32 bit ELF
 * 64 bit ELF
