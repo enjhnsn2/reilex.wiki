@@ -1,8 +1,8 @@
 ![engine_diagram](https://github.com/enjhnsn2/reilex/blob/master/wiki/engine_diagram.png)
-The main purpose of this project was to create a barebones symbolic execution engine, so here it is.
-The basic outline of symbolically executing a basic block essentially goes like this:
-1. We load the state from before the first instruction is executed.*  
-2. We iterate over the REIL instructions in that basic block, at each step we:  
+The backbone of Reilex is the symbolic execution engine.  
+The basic outline of symbolically executing a basic block is as follows:
+1. Load state from before the first instruction is executed.*  
+2. Iterate over the REIL instructions in that basic block, at each step:  
     a.Load the symbolic value of each operand from the current state  
     b.Apply the REIL instruction**  
     c.Update the state according to the results of the REIL instruction  
