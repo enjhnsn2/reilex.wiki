@@ -1,7 +1,7 @@
 What is Reilex?
 
-Reilex is a very barebones implementation of a symbolic execution pipeline. Essentially what this means is that it allows for higher level analysis through a well-defined API without making the user do any processing of the binary themselves. It includes:
-* Loader
+Reilex is a very barebones implementation of a symbolic execution pipeline for the Reverse Engineering Intermediate Language. It allows for higher level analysis of binaries through a well-defined API by abstracting away the basic steps of processing the binary. It includes:
+* Binary Loader
 * Machine code -> REIL lifter
 * Symbolic Execution Engine
 * Some example applications  
